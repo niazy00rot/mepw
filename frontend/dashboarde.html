@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dashboarde.css">
+</head>
+<body>
+    <div class="container">
+        <div class="foter">
+            <h1 id="name" class="name">name</h1>
+            <h1 id="username" class="username"> username</h1>
+            <button type="submit" class="btn-logout">Logout</button>
+        </div>
+        <div class="mid">
+            <button id="balance-btn" class="btn">Balance</button>
+            <button id="send-btn" class="btn">Send</button>
+            <button id="receive-btn" class="btn">Receive</button>
+            <button id="history-btn" class="btn">History</button>
+        </div>
+        <div class="show">
+            <div id="balance" class="balance"></div>
+
+
+            <div class="send">
+                <h2>Send money</h2>
+                <form id="send-form" action="#" method="POST">
+                    <div id="input_group">
+                        <label for="send-username">username</label>
+                        <input id="send-username" name="username" placeholder="username" required>
+                    </div>
+                    <div id="input_group">
+                        <label for="amount_send">Amount</label>
+                        <input id="amount_send" name="amount" placeholder="Amount" required>
+                    </div>
+                    <button type="submit" class="btn_send">Send</button>
+                </form>
+            </div>
+
+
+            <div class="Receiv">
+                <h2>resive money</h2>
+                <form id="resive-form" action="#" method="POST">
+                    <div id="input_group">
+                        <label for="resive-username">username</label>
+                        <input id="resive-username" name="username" placeholder="username" required>
+                    </div>
+                    <div id="input_group">
+                        <label for="amount_resive">Amount</label>
+                        <input id="amount_resive" name="amount" placeholder="Amount" required>
+                    </div>
+                    <button type="submit" class="btn_resive">Resive</button>
+                </form>
+            </div>
+
+
+            <div class="history">
+            </div>
+
+
+        </div>
+    </div>
+    <script src="dashboarde.js"></script>
+
+</body>
+</html>
